@@ -1,5 +1,4 @@
 Flask
 Flask-Mail
-stripe
 gunicorn
 Werkzeug
